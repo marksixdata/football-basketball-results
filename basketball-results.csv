@@ -33,50 +33,220 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-10-11,02:00:00,德国篮球联赛,费希塔,乌尔姆,费希塔,乌尔姆,97,92,33,47
 2026-10-11,21:00:00,德国篮球联赛,不伦瑞克,路德维希堡,不伦瑞克,路德维希堡,98,107,42,44
 2026-10-11,22:30:00,德国篮球联赛,法兰克福,汉堡,法兰克福,汉堡,89,78,42,43
+2026-10-21,03:00:00,NBA,"Detroit Pistons","Boston Celtics",活塞,凯尔特人,121,113,,
+2026-10-21,07:00:00,NBA,"New York Knicks","Philadelphia 76ers",尼克斯,76人,100,106,,
+2026-10-21,09:50:00,NBA,"San Antonio Spurs","Oklahoma City Thunder",马刺,雷霆,104,116,,
+2026-10-22,07:00:00,NBA,"Orlando Magic","Atlanta Hawks",魔术,老鹰,125,132,,
+2026-10-22,07:00:00,NBA,"Washington Wizards","Milwaukee Bucks",奇才,雄鹿,128,116,,
+2026-10-22,07:30:00,NBA,"Brooklyn Nets","Charlotte Hornets",篮网,黄蜂,103,110,,
+2026-10-22,07:30:00,NBA,"Miami Heat","Minnesota Timberwolves",热火,森林狼,106,131,,
+2026-10-22,07:30:00,NBA,"Toronto Raptors","Chicago Bulls",猛龙,公牛,135,92,,
+2026-10-22,08:00:00,NBA,"Memphis Grizzlies","Utah Jazz",灰熊,爵士,123,103,,
+2026-10-22,08:00:00,NBA,"New Orleans Pelicans","Indiana Pacers",鹈鹕,步行者,120,123,,
+2026-10-22,08:30:00,NBA,"Houston Rockets","Dallas Mavericks",火箭,独行侠,128,110,,
+2026-10-22,10:00:00,NBA,"Los Angeles Lakers","Golden State Warriors",湖人,勇士,127,105,,
+2026-10-22,10:00:00,NBA,"Portland Trail Blazers","Phoenix Suns",开拓者,太阳,124,83,,
+2026-10-22,10:30:00,NBA,"LA Clippers","Sacramento Kings",快船,国王,121,96,,
+2026-10-23,07:00:00,NBA,"Philadelphia 76ers","Cleveland Cavaliers",76人,骑士,114,106,,
+2026-10-23,09:30:00,NBA,"Oklahoma City Thunder","Denver Nuggets",雷霆,掘金,96,84,,
 2026-10-24,02:00:00,德国篮球联赛,奥尔登堡,班贝格,奥尔登堡,班贝格,70,80,39,37
+2026-10-24,04:00:00,NBA,"Milwaukee Bucks","Chicago Bulls",雄鹿,公牛,125,132,,
+2026-10-24,07:00:00,NBA,"Boston Celtics","New York Knicks",凯尔特人,尼克斯,107,103,,
+2026-10-24,07:00:00,NBA,"Charlotte Hornets","Atlanta Hawks",黄蜂,老鹰,81,128,,
+2026-10-24,07:00:00,NBA,"Indiana Pacers","Dallas Mavericks",步行者,独行侠,105,121,,
+2026-10-24,07:00:00,NBA,"Orlando Magic","Minnesota Timberwolves",魔术,森林狼,93,115,,
+2026-10-24,07:00:00,NBA,"Washington Wizards","Toronto Raptors",奇才,猛龙,102,112,,
+2026-10-24,08:00:00,NBA,"Miami Heat","Detroit Pistons",热火,活塞,111,128,,
+2026-10-24,09:30:00,NBA,"San Antonio Spurs","Houston Rockets",马刺,火箭,110,114,,
+2026-10-24,09:30:00,NBA,"Utah Jazz","New Orleans Pelicans",爵士,鹈鹕,120,119,,
+2026-10-24,10:00:00,NBA,"Golden State Warriors","Memphis Grizzlies",勇士,灰熊,108,111,,
+2026-10-24,10:00:00,NBA,"Los Angeles Lakers","LA Clippers",湖人,快船,125,117,,
+2026-10-24,10:00:00,NBA,"Sacramento Kings","Portland Trail Blazers",国王,开拓者,120,128,,
 2026-10-25,00:30:00,德国篮球联赛,魏森费尔斯,罗斯托克,魏森费尔斯,罗斯托克,103,98,48,43
 2026-10-25,02:00:00,德国篮球联赛,费希塔,特里尔,费希塔,特里尔,88,97,35,43
 2026-10-25,02:00:00,德国篮球联赛,路德维希堡,波恩,路德维希堡,波恩,84,68,43,29
+2026-10-25,06:00:00,NBA,"Charlotte Hornets","Miami Heat",黄蜂,热火,115,110,,
+2026-10-25,07:30:00,NBA,"Cleveland Cavaliers","Brooklyn Nets",骑士,篮网,125,121,,
+2026-10-25,07:30:00,NBA,"Philadelphia 76ers","Milwaukee Bucks",76人,雄鹿,127,116,,
+2026-10-25,08:00:00,NBA,"Chicago Bulls","Washington Wizards",公牛,奇才,120,124,,
+2026-10-25,08:00:00,NBA,"Dallas Mavericks","San Antonio Spurs",独行侠,马刺,106,122,,
+2026-10-25,08:30:00,NBA,"Atlanta Hawks","Houston Rockets",老鹰,火箭,114,121,,
+2026-10-25,09:00:00,NBA,"Denver Nuggets","New Orleans Pelicans",掘金,鹈鹕,141,135,,
+2026-10-25,10:00:00,NBA,"Phoenix Suns","Golden State Warriors",太阳,勇士,131,122,,
 2026-10-25,22:00:00,德国篮球联赛,哈根,不伦瑞克,哈根,不伦瑞克,88,73,48,37
 2026-10-25,23:30:00,德国篮球联赛,拜仁,汉堡,拜仁,汉堡,96,77,42,41
 2026-10-26,01:00:00,德国篮球联赛,柏林阿尔巴,乌尔姆,柏林阿尔巴,乌尔姆,98,82,45,43
+2026-10-26,05:00:00,NBA,"Utah Jazz","Los Angeles Lakers",爵士,湖人,123,132,,
+2026-10-26,06:00:00,NBA,"Brooklyn Nets","Indiana Pacers",篮网,步行者,109,136,,
+2026-10-26,07:00:00,NBA,"Minnesota Timberwolves","Toronto Raptors",森林狼,猛龙,117,94,,
+2026-10-26,07:00:00,NBA,"New York Knicks","Orlando Magic",尼克斯,魔术,102,111,,
+2026-10-26,07:00:00,NBA,"Oklahoma City Thunder","LA Clippers",雷霆,快船,108,101,,
+2026-10-26,07:30:00,NBA,"Philadelphia 76ers","Detroit Pistons",76人,活塞,93,106,,
+2026-10-26,09:00:00,NBA,"Sacramento Kings","Memphis Grizzlies",国王,灰熊,112,123,,
 2026-10-27,03:00:00,德国篮球联赛,维尔茨堡,开姆尼茨,维尔茨堡,开姆尼茨,98,88,50,42
+2026-10-27,07:00:00,NBA,"Charlotte Hornets","Washington Wizards",黄蜂,奇才,110,103,,
+2026-10-27,07:00:00,NBA,"Cleveland Cavaliers","Minnesota Timberwolves",骑士,森林狼,127,125,,
+2026-10-27,07:30:00,NBA,"Boston Celtics","Chicago Bulls",凯尔特人,公牛,134,99,,
+2026-10-27,07:30:00,NBA,"Miami Heat","Dallas Mavericks",热火,独行侠,109,113,,
+2026-10-27,08:00:00,NBA,"Milwaukee Bucks","Indiana Pacers",雄鹿,步行者,110,102,,
+2026-10-27,08:00:00,NBA,"Oklahoma City Thunder","Phoenix Suns",雷霆,太阳,125,114,,
+2026-10-27,08:30:00,NBA,"Houston Rockets","Atlanta Hawks",火箭,老鹰,120,110,,
+2026-10-27,09:00:00,NBA,"Utah Jazz","Memphis Grizzlies",爵士,灰熊,105,110,,
+2026-10-27,10:00:00,NBA,"Denver Nuggets","Golden State Warriors",掘金,勇士,114,134,,
+2026-10-28,07:30:00,NBA,"Boston Celtics","Brooklyn Nets",凯尔特人,篮网,125,124,,
+2026-10-28,08:00:00,NBA,"New York Knicks","Detroit Pistons",尼克斯,活塞,111,97,,
+2026-10-28,08:00:00,NBA,"San Antonio Spurs","Sacramento Kings",马刺,国王,130,103,,
+2026-10-28,11:00:00,NBA,"Los Angeles Lakers","Portland Trail Blazers",湖人,开拓者,129,136,,
+2026-10-29,07:00:00,NBA,"Atlanta Hawks","Miami Heat",老鹰,热火,117,129,,
+2026-10-29,07:00:00,NBA,"Cleveland Cavaliers","Washington Wizards",骑士,奇才,121,111,,
+2026-10-29,07:00:00,NBA,"Detroit Pistons","Charlotte Hornets",活塞,黄蜂,97,89,,
+2026-10-29,07:00:00,NBA,"Indiana Pacers","Philadelphia 76ers",步行者,76人,109,114,,
+2026-10-29,07:30:00,NBA,"Toronto Raptors","Orlando Magic",猛龙,魔术,129,99,,
+2026-10-29,08:00:00,NBA,"Chicago Bulls","New York Knicks",公牛,尼克斯,127,133,,
+2026-10-29,08:00:00,NBA,"Milwaukee Bucks","Houston Rockets",雄鹿,火箭,100,132,,
+2026-10-29,08:00:00,NBA,"Minnesota Timberwolves","Golden State Warriors",森林狼,勇士,114,119,,
+2026-10-29,08:00:00,NBA,"New Orleans Pelicans","Denver Nuggets",鹈鹕,掘金,91,104,,
+2026-10-29,09:00:00,NBA,"Utah Jazz","San Antonio Spurs",爵士,马刺,111,117,,
+2026-10-29,09:30:00,NBA,"Dallas Mavericks","Oklahoma City Thunder",独行侠,雷霆,120,96,,
+2026-10-29,10:30:00,NBA,"LA Clippers","Los Angeles Lakers",快船,湖人,87,103,,
 2026-10-29,17:00:00,澳大利亚篮球联赛,布里斯班子弹,凯恩斯太攀蛇,布里斯班子弹,凯恩斯太攀蛇,85,107,42,57
+2026-10-30,08:00:00,NBA,"Atlanta Hawks","Cleveland Cavaliers",老鹰,骑士,114,111,,
+2026-10-30,08:00:00,NBA,"New Orleans Pelicans","Sacramento Kings",鹈鹕,国王,132,120,,
+2026-10-30,10:00:00,NBA,"Portland Trail Blazers","Memphis Grizzlies",开拓者,灰熊,103,124,,
 2026-10-30,14:30:00,澳大利亚篮球联赛,新西兰破坏者,阿德莱德36人,新西兰破坏者,阿德莱德36人,101,108,44,56
 2026-10-30,16:30:00,澳大利亚篮球联赛,塔斯马尼亚跳蚁,悉尼国王,塔斯马尼亚跳蚁,悉尼国王,68,71,31,37
 2026-10-31,01:30:00,德国篮球联赛,耶拿,法兰克福,耶拿,法兰克福,82,93,53,50
 2026-10-31,03:00:00,德国篮球联赛,哈根,费希塔,哈根,费希塔,74,100,38,56
+2026-10-31,07:00:00,NBA,"Washington Wizards","Charlotte Hornets",奇才,黄蜂,95,79,,
+2026-10-31,07:30:00,NBA,"Boston Celtics","Chicago Bulls",凯尔特人,公牛,125,111,,
+2026-10-31,07:30:00,NBA,"Brooklyn Nets","Detroit Pistons",篮网,活塞,94,110,,
+2026-10-31,07:30:00,NBA,"Philadelphia 76ers","New York Knicks",76人,尼克斯,98,93,,
+2026-10-31,07:30:00,NBA,"Toronto Raptors","Orlando Magic",猛龙,魔术,114,121,,
+2026-10-31,08:00:00,NBA,"Dallas Mavericks","Houston Rockets",独行侠,火箭,116,111,,
+2026-10-31,08:00:00,NBA,"Miami Heat","Indiana Pacers",热火,步行者,145,125,,
+2026-10-31,08:00:00,NBA,"Minnesota Timberwolves","LA Clippers",森林狼,快船,127,101,,
+2026-10-31,10:00:00,NBA,"Golden State Warriors","Los Angeles Lakers",勇士,湖人,112,95,,
+2026-10-31,10:00:00,NBA,"Phoenix Suns","Denver Nuggets",太阳,掘金,120,127,,
 2026-10-31,16:30:00,澳大利亚篮球联赛,凯恩斯太攀蛇,墨尔本联,凯恩斯太攀蛇,墨尔本联,97,113,54,51
 2026-10-31,18:30:00,澳大利亚篮球联赛,珀斯野猫,伊拉瓦拉老鹰,珀斯野猫,伊拉瓦拉老鹰,98,105,44,51
 2026-11-01,01:30:00,德国篮球联赛,不伦瑞克,维尔茨堡,不伦瑞克,维尔茨堡,72,96,30,58
 2026-11-01,01:30:00,德国篮球联赛,乌尔姆,奥尔登堡,乌尔姆,奥尔登堡,81,65,44,32
+2026-11-01,03:00:00,NBA,"Utah Jazz","Portland Trail Blazers",爵士,开拓者,90,112,,
 2026-11-01,03:00:00,德国篮球联赛,开姆尼茨,路德维希堡,开姆尼茨,路德维希堡,94,78,43,48
+2026-11-01,06:00:00,NBA,"Charlotte Hornets","Philadelphia 76ers",黄蜂,76人,104,109,,
+2026-11-01,07:00:00,NBA,"New Orleans Pelicans","Atlanta Hawks",鹈鹕,老鹰,121,99,,
+2026-11-01,08:00:00,NBA,"Memphis Grizzlies","Sacramento Kings",灰熊,国王,136,105,,
+2026-11-01,08:00:00,NBA,"Milwaukee Bucks","Cleveland Cavaliers",雄鹿,骑士,111,136,,
+2026-11-01,08:00:00,NBA,"San Antonio Spurs","Minnesota Timberwolves",马刺,森林狼,121,111,,
+2026-11-01,08:30:00,NBA,"Houston Rockets","Oklahoma City Thunder",火箭,雷霆,119,98,,
 2026-11-01,12:00:00,澳大利亚篮球联赛,东南墨尔本凤凰,塔斯马尼亚跳蚁,东南墨尔本凤凰,塔斯马尼亚跳蚁,89,98,39,57
 2026-11-01,14:00:00,澳大利亚篮球联赛,阿德莱德36人,布里斯班子弹,阿德莱德36人,布里斯班子弹,89,96,43,50
 2026-11-01,22:00:00,德国篮球联赛,班贝格,耶拿,班贝格,耶拿,88,78,47,43
 2026-11-01,22:00:00,德国篮球联赛,罗斯托克,拜仁,罗斯托克,拜仁,69,67,38,40
 2026-11-01,23:30:00,德国篮球联赛,汉堡,魏森费尔斯,汉堡,魏森费尔斯,89,109,49,54
 2026-11-02,01:00:00,德国篮球联赛,波恩,柏林阿尔巴,波恩,柏林阿尔巴,95,88,42,45
+2026-11-02,04:30:00,NBA,"Orlando Magic","Boston Celtics",魔术,凯尔特人,97,108,,
+2026-11-02,06:00:00,NBA,"Indiana Pacers","Brooklyn Nets",步行者,篮网,90,98,,
+2026-11-02,09:30:00,NBA,"Golden State Warriors","LA Clippers",勇士,快船,124,112,,
+2026-11-02,10:00:00,NBA,"Los Angeles Lakers","Toronto Raptors",湖人,猛龙,131,125,,
 2026-11-02,16:30:00,澳大利亚篮球联赛,墨尔本联,新西兰破坏者,墨尔本联,新西兰破坏者,94,74,43,39
+2026-11-03,08:00:00,NBA,"Cleveland Cavaliers","Oklahoma City Thunder",骑士,雷霆,112,117,,
+2026-11-03,08:30:00,NBA,"Charlotte Hornets","Detroit Pistons",黄蜂,活塞,91,124,,
+2026-11-03,08:30:00,NBA,"Indiana Pacers","Atlanta Hawks",步行者,老鹰,104,108,,
+2026-11-03,08:30:00,NBA,"New York Knicks","Brooklyn Nets",尼克斯,篮网,103,90,,
+2026-11-03,08:30:00,NBA,"Orlando Magic","Washington Wizards",魔术,奇才,94,103,,
+2026-11-03,08:30:00,NBA,"Philadelphia 76ers","Chicago Bulls",76人,公牛,126,107,,
+2026-11-03,09:00:00,NBA,"Dallas Mavericks","Sacramento Kings",独行侠,国王,100,115,,
+2026-11-03,09:00:00,NBA,"Memphis Grizzlies","New Orleans Pelicans",灰熊,鹈鹕,134,135,,
+2026-11-03,09:00:00,NBA,"Minnesota Timberwolves","Milwaukee Bucks",森林狼,雄鹿,112,100,,
+2026-11-03,09:30:00,NBA,"Houston Rockets","Boston Celtics",火箭,凯尔特人,109,93,,
+2026-11-03,09:30:00,NBA,"San Antonio Spurs","Utah Jazz",马刺,爵士,119,97,,
+2026-11-03,10:00:00,NBA,"Denver Nuggets","Portland Trail Blazers",掘金,开拓者,110,118,,
+2026-11-03,11:00:00,NBA,"Golden State Warriors","Phoenix Suns",勇士,太阳,116,113,,
+2026-11-03,11:00:00,NBA,"LA Clippers","Toronto Raptors",快船,猛龙,118,125,,
+2026-11-03,11:00:00,NBA,"Los Angeles Lakers","Miami Heat",湖人,热火,138,117,,
 2026-11-04,17:00:00,澳大利亚篮球联赛,布里斯班子弹,珀斯野猫,布里斯班子弹,珀斯野猫,109,104,63,43
+2026-11-05,08:00:00,NBA,"Detroit Pistons","Philadelphia 76ers",活塞,76人,106,112,,
+2026-11-05,08:00:00,NBA,"Washington Wizards","Atlanta Hawks",奇才,老鹰,105,120,,
+2026-11-05,08:30:00,NBA,"Boston Celtics","Milwaukee Bucks",凯尔特人,雄鹿,109,102,,
+2026-11-05,08:30:00,NBA,"Brooklyn Nets","Charlotte Hornets",篮网,黄蜂,114,104,,
+2026-11-05,08:30:00,NBA,"New York Knicks","Chicago Bulls",尼克斯,公牛,135,105,,
+2026-11-05,09:00:00,NBA,"Memphis Grizzlies","Indiana Pacers",灰熊,步行者,103,107,,
+2026-11-05,09:00:00,NBA,"New Orleans Pelicans","Utah Jazz",鹈鹕,爵士,120,113,,
+2026-11-05,09:00:00,NBA,"Oklahoma City Thunder","Cleveland Cavaliers",雷霆,骑士,124,116,,
+2026-11-05,09:30:00,NBA,"Houston Rockets","Minnesota Timberwolves",火箭,森林狼,107,117,,
+2026-11-05,10:00:00,NBA,"Denver Nuggets","Toronto Raptors",掘金,猛龙,128,109,,
+2026-11-05,10:00:00,NBA,"Phoenix Suns","Portland Trail Blazers",太阳,开拓者,119,132,,
+2026-11-05,10:30:00,NBA,"San Antonio Spurs","Dallas Mavericks",马刺,独行侠,112,111,,
+2026-11-05,11:00:00,NBA,"Sacramento Kings","Los Angeles Lakers",国王,湖人,103,116,,
+2026-11-05,11:30:00,NBA,"LA Clippers","Miami Heat",快船,热火,116,117,,
 2026-11-05,16:30:00,澳大利亚篮球联赛,凯恩斯太攀蛇,伊拉瓦拉老鹰,凯恩斯太攀蛇,伊拉瓦拉老鹰,95,107,62,61
+2026-11-06,10:00:00,NBA,"Phoenix Suns","Orlando Magic",太阳,魔术,117,104,,
+2026-11-06,11:00:00,NBA,"Golden State Warriors","Miami Heat",勇士,热火,120,100,,
 2026-11-06,16:30:00,澳大利亚篮球联赛,塔斯马尼亚跳蚁,新西兰破坏者,塔斯马尼亚跳蚁,新西兰破坏者,79,77,43,43
 2026-11-07,03:00:00,德国篮球联赛,柏林阿尔巴,哈根,柏林阿尔巴,哈根,102,72,56,47
+2026-11-07,08:00:00,NBA,"Atlanta Hawks","Washington Wizards",老鹰,奇才,139,132,,
+2026-11-07,08:00:00,NBA,"Charlotte Hornets","Boston Celtics",黄蜂,凯尔特人,80,119,,
+2026-11-07,08:30:00,NBA,"Cleveland Cavaliers","Philadelphia 76ers",骑士,76人,119,95,,
+2026-11-07,09:00:00,NBA,"Dallas Mavericks","Utah Jazz",独行侠,爵士,112,100,,
+2026-11-07,09:00:00,NBA,"Memphis Grizzlies","Oklahoma City Thunder",灰熊,雷霆,97,128,,
+2026-11-07,09:00:00,NBA,"Milwaukee Bucks","Toronto Raptors",雄鹿,猛龙,107,121,,
+2026-11-07,09:00:00,NBA,"New Orleans Pelicans","Minnesota Timberwolves",鹈鹕,森林狼,109,115,,
+2026-11-07,11:00:00,NBA,"Los Angeles Lakers","Portland Trail Blazers",湖人,开拓者,124,118,,
+2026-11-07,11:00:00,NBA,"Sacramento Kings","San Antonio Spurs",国王,马刺,109,124,,
 2026-11-07,14:30:00,澳大利亚篮球联赛,阿德莱德36人,伊拉瓦拉老鹰,阿德莱德36人,伊拉瓦拉老鹰,106,78,49,37
 2026-11-07,16:30:00,澳大利亚篮球联赛,墨尔本联,布里斯班子弹,墨尔本联,布里斯班子弹,120,92,62,48
 2026-11-08,01:30:00,德国篮球联赛,特里尔,班贝格,特里尔,班贝格,92,79,47,35
 2026-11-08,01:30:00,德国篮球联赛,罗斯托克,乌尔姆,罗斯托克,乌尔姆,97,87,58,45
 2026-11-08,03:00:00,德国篮球联赛,波恩,不伦瑞克,波恩,不伦瑞克,97,87,48,52
 2026-11-08,03:00:00,德国篮球联赛,费希塔,开姆尼茨,费希塔,开姆尼茨,99,90,45,50
+2026-11-08,06:00:00,NBA,"Indiana Pacers","Denver Nuggets",步行者,掘金,102,114,,
+2026-11-08,08:30:00,NBA,"Atlanta Hawks","Brooklyn Nets",老鹰,篮网,124,121,,
+2026-11-08,09:00:00,NBA,"Cleveland Cavaliers","New York Knicks",骑士,尼克斯,97,109,,
+2026-11-08,09:00:00,NBA,"Oklahoma City Thunder","Washington Wizards",雷霆,奇才,114,75,,
+2026-11-08,09:30:00,NBA,"Golden State Warriors","Orlando Magic",勇士,魔术,126,119,,
+2026-11-08,10:00:00,NBA,"Phoenix Suns","Houston Rockets",太阳,火箭,102,99,,
+2026-11-08,11:00:00,NBA,"Portland Trail Blazers","San Antonio Spurs",开拓者,马刺,103,125,,
 2026-11-08,12:00:00,澳大利亚篮球联赛,悉尼国王,东南墨尔本凤凰,悉尼国王,东南墨尔本凤凰,110,99,54,51
 2026-11-08,14:00:00,澳大利亚篮球联赛,珀斯野猫,凯恩斯太攀蛇,珀斯野猫,凯恩斯太攀蛇,92,100,48,53
 2026-11-08,22:00:00,德国篮球联赛,魏森费尔斯,法兰克福,魏森费尔斯,法兰克福,77,73,36,45
 2026-11-08,23:30:00,德国篮球联赛,路德维希堡,奥尔登堡,路德维希堡,奥尔登堡,72,74,39,44
 2026-11-09,01:00:00,德国篮球联赛,维尔茨堡,拜仁,维尔茨堡,拜仁,73,94,39,49
+2026-11-09,04:30:00,NBA,"Chicago Bulls","Philadelphia 76ers",公牛,76人,121,127,,
+2026-11-09,07:00:00,NBA,"Detroit Pistons","Los Angeles Lakers",活塞,湖人,116,121,,
+2026-11-09,08:00:00,NBA,"Minnesota Timberwolves","Utah Jazz",森林狼,爵士,115,100,,
+2026-11-09,08:30:00,NBA,"Dallas Mavericks","Brooklyn Nets",独行侠,篮网,130,93,,
+2026-11-09,09:00:00,NBA,"Milwaukee Bucks","Boston Celtics",雄鹿,凯尔特人,97,117,,
+2026-11-09,10:00:00,NBA,"LA Clippers","New Orleans Pelicans",快船,鹈鹕,139,123,,
+2026-11-09,10:00:00,NBA,"Sacramento Kings","Miami Heat",国王,热火,108,114,,
 2026-11-10,03:00:00,德国篮球联赛,耶拿,汉堡,耶拿,汉堡,87,91,46,53
+2026-11-10,08:00:00,NBA,"Atlanta Hawks","Los Angeles Lakers",老鹰,湖人,114,124,,
+2026-11-10,08:00:00,NBA,"Charlotte Hornets","Cleveland Cavaliers",黄蜂,骑士,124,112,,
+2026-11-10,08:00:00,NBA,"Detroit Pistons","Washington Wizards",活塞,奇才,122,111,,
+2026-11-10,08:30:00,NBA,"Toronto Raptors","Memphis Grizzlies",猛龙,灰熊,102,118,,
+2026-11-10,09:00:00,NBA,"Dallas Mavericks","Indiana Pacers",独行侠,步行者,125,122,,
+2026-11-10,09:30:00,NBA,"Houston Rockets","Denver Nuggets",火箭,掘金,110,100,,
+2026-11-10,10:00:00,NBA,"Phoenix Suns","San Antonio Spurs",太阳,马刺,96,122,,
+2026-11-10,11:00:00,NBA,"Golden State Warriors","New Orleans Pelicans",勇士,鹈鹕,138,87,,
+2026-11-11,08:30:00,NBA,"New York Knicks","Milwaukee Bucks",尼克斯,雄鹿,117,85,,
+2026-11-11,09:00:00,NBA,"Philadelphia 76ers","Boston Celtics",76人,凯尔特人,101,123,,
+2026-11-11,10:00:00,NBA,"Phoenix Suns","LA Clippers",太阳,快船,133,110,,
+2026-11-11,10:00:00,NBA,"Utah Jazz","Miami Heat",爵士,热火,109,115,,
+2026-11-11,11:00:00,NBA,"Sacramento Kings","Orlando Magic",国王,魔术,100,107,,
+2026-11-11,12:00:00,NBA,"Portland Trail Blazers","Oklahoma City Thunder",开拓者,雷霆,123,103,,
 2026-11-11,16:30:00,澳大利亚篮球联赛,东南墨尔本凤凰,伊拉瓦拉老鹰,东南墨尔本凤凰,伊拉瓦拉老鹰,110,120,54,71
 2026-11-12,03:45:00,Euroleague,巴黎,费内巴切,巴黎,费内巴切,111,109,50,43
 2026-11-12,03:45:00,Euroleague,贝游击,巴斯克尼亚,贝游击,巴斯克尼亚,80,66,42,38
+2026-11-12,08:00:00,NBA,"Indiana Pacers","Washington Wizards",步行者,奇才,114,101,,
+2026-11-12,08:00:00,NBA,"New York Knicks","Cleveland Cavaliers",尼克斯,骑士,107,115,,
+2026-11-12,08:00:00,NBA,"Toronto Raptors","Boston Celtics",猛龙,凯尔特人,93,98,,
+2026-11-12,09:00:00,NBA,"Chicago Bulls","San Antonio Spurs",公牛,马刺,119,124,,
+2026-11-12,09:00:00,NBA,"Memphis Grizzlies","Denver Nuggets",灰熊,掘金,118,123,,
+2026-11-12,09:00:00,NBA,"Milwaukee Bucks","Los Angeles Lakers",雄鹿,湖人,112,123,,
+2026-11-12,09:00:00,NBA,"New Orleans Pelicans","Brooklyn Nets",鹈鹕,篮网,111,145,,
+2026-11-12,10:00:00,NBA,"Utah Jazz","Orlando Magic",爵士,魔术,108,123,,
+2026-11-12,10:30:00,NBA,"Houston Rockets","Golden State Warriors",火箭,勇士,115,108,,
+2026-11-12,11:00:00,NBA,"Portland Trail Blazers","Oklahoma City Thunder",开拓者,雷霆,118,108,,
 2026-11-12,16:30:00,澳大利亚篮球联赛,阿德莱德36人,墨尔本联,阿德莱德36人,墨尔本联,101,93,59,35
 2026-11-12,18:30:00,澳大利亚篮球联赛,珀斯野猫,塔斯马尼亚跳蚁,珀斯野猫,塔斯马尼亚跳蚁,98,92,43,48
 2026-11-13,03:05:00,Euroleague,马卡比,特拉维夫工人,马卡比,特拉维夫工人,80,73,41,33
@@ -84,24 +254,59 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-11-13,03:30:00,Euroleague,巴伦西亚,拜仁,巴伦西亚,拜仁,102,87,52,41
 2026-11-13,03:30:00,Euroleague,米兰,萨拉基利斯,米兰,萨拉基利斯,83,86,41,45
 2026-11-13,04:00:00,Euroleague,皇马,贝红星,皇马,贝红星,105,84,56,41
+2026-11-13,08:00:00,NBA,"Philadelphia 76ers","Toronto Raptors",76人,猛龙,123,112,,
+2026-11-13,08:00:00,NBA,"Washington Wizards","Detroit Pistons",奇才,活塞,140,144,,
+2026-11-13,09:00:00,NBA,"Minnesota Timberwolves","Dallas Mavericks",森林狼,独行侠,133,94,,
+2026-11-13,10:00:00,NBA,"Phoenix Suns","Charlotte Hornets",太阳,黄蜂,101,96,,
 2026-11-13,14:30:00,澳大利亚篮球联赛,新西兰破坏者,布里斯班子弹,新西兰破坏者,布里斯班子弹,94,90,40,40
 2026-11-13,16:30:00,澳大利亚篮球联赛,凯恩斯太攀蛇,悉尼国王,凯恩斯太攀蛇,悉尼国王,84,82,32,53
 2026-11-14,01:30:00,Euroleague,埃菲斯,博洛尼亚,埃菲斯,博洛尼亚,103,91,60,43
 2026-11-14,03:00:00,德国篮球联赛,哈根,路德维希堡,哈根,路德维希堡,79,93,47,45
 2026-11-14,03:15:00,Euroleague,帕纳辛纳科斯,巴萨,帕纳辛纳科斯,巴萨,74,76,33,32
 2026-11-14,03:30:00,Euroleague,里昂,贝西克塔斯,里昂,贝西克塔斯,91,95,52,43
+2026-11-14,08:00:00,NBA,"Indiana Pacers","New York Knicks",步行者,尼克斯,106,104,,
+2026-11-14,08:00:00,NBA,"Orlando Magic","Milwaukee Bucks",魔术,雄鹿,107,99,,
+2026-11-14,09:00:00,NBA,"Chicago Bulls","Atlanta Hawks",公牛,老鹰,125,117,,
+2026-11-14,09:00:00,NBA,"Miami Heat","Cleveland Cavaliers",热火,骑士,133,121,,
+2026-11-14,09:00:00,NBA,"New Orleans Pelicans","Memphis Grizzlies",鹈鹕,灰熊,111,142,,
+2026-11-14,09:30:00,NBA,"Houston Rockets","Utah Jazz",火箭,爵士,125,118,,
+2026-11-14,10:30:00,NBA,"San Antonio Spurs","Golden State Warriors",马刺,勇士,123,85,,
+2026-11-14,11:00:00,NBA,"Sacramento Kings","Portland Trail Blazers",国王,开拓者,107,120,,
+2026-11-14,11:30:00,NBA,"LA Clippers","Oklahoma City Thunder",快船,雷霆,113,112,,
 2026-11-14,16:30:00,澳大利亚篮球联赛,墨尔本联,东南墨尔本凤凰,墨尔本联,东南墨尔本凤凰,102,95,64,39
 2026-11-14,18:30:00,澳大利亚篮球联赛,珀斯野猫,伊拉瓦拉老鹰,珀斯野猫,伊拉瓦拉老鹰,111,100,50,48
 2026-11-15,01:30:00,德国篮球联赛,乌尔姆,耶拿,乌尔姆,耶拿,97,78,50,39
 2026-11-15,01:30:00,德国篮球联赛,班贝格,波恩,班贝格,波恩,71,85,37,42
 2026-11-15,03:00:00,德国篮球联赛,奥尔登堡,柏林阿尔巴,奥尔登堡,柏林阿尔巴,77,95,29,51
 2026-11-15,03:00:00,德国篮球联赛,汉堡,维尔茨堡,汉堡,维尔茨堡,91,84,57,40
+2026-11-15,08:00:00,NBA,"New Orleans Pelicans","Denver Nuggets",鹈鹕,掘金,108,116,,
+2026-11-15,08:30:00,NBA,"Cleveland Cavaliers","Dallas Mavericks",骑士,独行侠,127,117,,
+2026-11-15,09:00:00,NBA,"Memphis Grizzlies","Brooklyn Nets",灰熊,篮网,129,110,,
+2026-11-15,09:00:00,NBA,"Miami Heat","Detroit Pistons",热火,活塞,137,117,,
+2026-11-15,09:00:00,NBA,"Minnesota Timberwolves","Chicago Bulls",森林狼,公牛,106,117,,
 2026-11-15,12:00:00,澳大利亚篮球联赛,悉尼国王,新西兰破坏者,悉尼国王,新西兰破坏者,111,102,45,45
 2026-11-15,14:00:00,澳大利亚篮球联赛,布里斯班子弹,塔斯马尼亚跳蚁,布里斯班子弹,塔斯马尼亚跳蚁,92,104,52,50
 2026-11-15,22:00:00,德国篮球联赛,法兰克福,特里尔,法兰克福,特里尔,85,99,44,46
 2026-11-15,22:00:00,德国篮球联赛,罗斯托克,费希塔,罗斯托克,费希塔,86,75,45,41
 2026-11-15,23:30:00,德国篮球联赛,拜仁,魏森费尔斯,拜仁,魏森费尔斯,91,61,42,31
 2026-11-16,01:00:00,德国篮球联赛,开姆尼茨,不伦瑞克,开姆尼茨,不伦瑞克,111,79,61,41
+2026-11-16,02:00:00,NBA,"Philadelphia 76ers","Indiana Pacers",76人,步行者,131,124,,
+2026-11-16,05:00:00,NBA,"Phoenix Suns","Los Angeles Lakers",太阳,湖人,123,131,,
+2026-11-16,05:30:00,NBA,"LA Clippers","Charlotte Hornets",快船,黄蜂,113,105,,
+2026-11-16,06:00:00,NBA,"Utah Jazz","San Antonio Spurs",爵士,马刺,102,110,,
+2026-11-16,07:00:00,NBA,"Boston Celtics","Dallas Mavericks",凯尔特人,独行侠,131,94,,
+2026-11-16,07:00:00,NBA,"Toronto Raptors","New York Knicks",猛龙,尼克斯,108,112,,
+2026-11-16,08:00:00,NBA,"Washington Wizards","Houston Rockets",奇才,火箭,119,147,,
+2026-11-16,09:00:00,NBA,"Milwaukee Bucks","Atlanta Hawks",雄鹿,老鹰,106,113,,
+2026-11-16,10:00:00,NBA,"Sacramento Kings","Oklahoma City Thunder",国王,雷霆,103,125,,
+2026-11-17,08:00:00,NBA,"Boston Celtics","Orlando Magic",凯尔特人,魔术,105,115,,
+2026-11-17,08:00:00,NBA,"Cleveland Cavaliers","Chicago Bulls",骑士,公牛,126,115,,
+2026-11-17,08:00:00,NBA,"Washington Wizards","Memphis Grizzlies",奇才,灰熊,120,136,,
+2026-11-17,08:30:00,NBA,"Brooklyn Nets","Philadelphia 76ers",篮网,76人,123,135,,
+2026-11-17,08:30:00,NBA,"Miami Heat","Houston Rockets",热火,火箭,128,110,,
+2026-11-17,09:00:00,NBA,"Minnesota Timberwolves","Portland Trail Blazers",森林狼,开拓者,106,98,,
+2026-11-17,09:00:00,NBA,"New Orleans Pelicans","Golden State Warriors",鹈鹕,勇士,115,94,,
+2026-11-17,10:00:00,NBA,"Denver Nuggets","Phoenix Suns",掘金,太阳,105,117,,
 2026-11-18,00:00:00,Euroleague,迪拜,埃菲斯,迪拜,埃菲斯,80,75,42,40
 2026-11-18,01:00:00,Euroleague,马卡比,奥林匹亚科斯,马卡比,奥林匹亚科斯,95,97,36,49
 2026-11-18,02:00:00,Euroleague,萨拉基利斯,拜仁,萨拉基利斯,拜仁,117,114,50,57
@@ -111,8 +316,25 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-11-18,03:30:00,Euroleague,米兰,贝红星,米兰,贝红星,91,77,42,44
 2026-11-18,03:45:00,Euroleague,贝游击,巴伦西亚,贝游击,巴伦西亚,64,76,34,36
 2026-11-18,04:00:00,Euroleague,博洛尼亚,帕纳辛纳科斯,博洛尼亚,帕纳辛纳科斯,84,79,40,43
+2026-11-18,08:30:00,NBA,"Toronto Raptors","New York Knicks",猛龙,尼克斯,102,111,,
+2026-11-18,09:00:00,NBA,"Minnesota Timberwolves","Portland Trail Blazers",森林狼,开拓者,106,105,,
+2026-11-18,09:00:00,NBA,"San Antonio Spurs","Detroit Pistons",马刺,活塞,93,105,,
+2026-11-18,11:30:00,NBA,"LA Clippers","Utah Jazz",快船,爵士,107,132,,
+2026-11-18,12:00:00,NBA,"Los Angeles Lakers","Charlotte Hornets",湖人,黄蜂,118,114,,
 2026-11-18,14:30:00,澳大利亚篮球联赛,新西兰破坏者,东南墨尔本凤凰,新西兰破坏者,东南墨尔本凤凰,96,101,55,44
 2026-11-19,01:00:00,Euroleague,贝西克塔斯,皇马,贝西克塔斯,皇马,83,79,45,37
+2026-11-19,08:00:00,NBA,"Cleveland Cavaliers","Memphis Grizzlies",骑士,灰熊,121,124,,
+2026-11-19,08:00:00,NBA,"Indiana Pacers","Houston Rockets",步行者,火箭,104,119,,
+2026-11-19,08:00:00,NBA,"Miami Heat","Milwaukee Bucks",热火,雄鹿,137,130,,
+2026-11-19,08:00:00,NBA,"Orlando Magic","Philadelphia 76ers",魔术,76人,116,121,,
+2026-11-19,08:30:00,NBA,"Brooklyn Nets","Chicago Bulls",篮网,公牛,107,137,,
+2026-11-19,08:30:00,NBA,"Toronto Raptors","Washington Wizards",猛龙,奇才,99,103,,
+2026-11-19,09:00:00,NBA,"Dallas Mavericks","Golden State Warriors",独行侠,勇士,116,94,,
+2026-11-19,09:00:00,NBA,"New Orleans Pelicans","Detroit Pistons",鹈鹕,活塞,109,122,,
+2026-11-19,09:00:00,NBA,"Oklahoma City Thunder","Atlanta Hawks",雷霆,老鹰,112,117,,
+2026-11-19,10:30:00,NBA,"Denver Nuggets","Boston Celtics",掘金,凯尔特人,105,101,,
+2026-11-19,11:00:00,NBA,"Los Angeles Lakers","Utah Jazz",湖人,爵士,97,109,,
+2026-11-19,11:00:00,NBA,"Sacramento Kings","Phoenix Suns",国王,太阳,107,128,,
 2026-11-19,16:30:00,澳大利亚篮球联赛,伊拉瓦拉老鹰,阿德莱德36人,伊拉瓦拉老鹰,阿德莱德36人,103,97,46,49
 2026-11-20,01:15:00,Euroleague,马卡比,迪拜,马卡比,迪拜,74,80,47,40
 2026-11-20,02:00:00,Euroleague,萨拉基利斯,帕纳辛纳科斯,萨拉基利斯,帕纳辛纳科斯,72,87,39,47
@@ -120,74 +342,173 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-11-20,03:30:00,Euroleague,米兰,费内巴切,米兰,费内巴切,78,70,37,38
 2026-11-20,03:45:00,Euroleague,巴黎,特拉维夫工人,巴黎,特拉维夫工人,97,96,48,45
 2026-11-20,04:00:00,Euroleague,巴伦西亚,博洛尼亚,巴伦西亚,博洛尼亚,92,87,50,40
+2026-11-20,09:00:00,NBA,"Memphis Grizzlies","Golden State Warriors",灰熊,勇士,126,98,,
+2026-11-20,09:00:00,NBA,"Milwaukee Bucks","Portland Trail Blazers",雄鹿,开拓者,114,124,,
+2026-11-20,09:00:00,NBA,"Minnesota Timberwolves","New York Knicks",森林狼,尼克斯,99,102,,
+2026-11-20,09:00:00,NBA,"San Antonio Spurs","LA Clippers",马刺,快船,124,112,,
 2026-11-20,16:30:00,澳大利亚篮球联赛,凯恩斯太攀蛇,珀斯野猫,凯恩斯太攀蛇,珀斯野猫,98,90,51,42
 2026-11-21,01:30:00,Euroleague,埃菲斯,里昂,埃菲斯,里昂,107,81,54,41
 2026-11-21,03:00:00,德国篮球联赛,维尔茨堡,费希塔,维尔茨堡,费希塔,91,97,46,35
 2026-11-21,03:15:00,Euroleague,奥林匹亚科斯,皇马,奥林匹亚科斯,皇马,92,76,50,33
 2026-11-21,03:30:00,Euroleague,巴萨,贝红星,巴萨,贝红星,100,103,40,44
 2026-11-21,03:45:00,Euroleague,贝游击,贝西克塔斯,贝游击,贝西克塔斯,91,87,41,41
+2026-11-21,08:00:00,NBA,"Atlanta Hawks","Charlotte Hornets",老鹰,黄蜂,111,97,,
+2026-11-21,08:30:00,NBA,"Brooklyn Nets","Orlando Magic",篮网,魔术,111,113,,
+2026-11-21,08:30:00,NBA,"Cleveland Cavaliers","Indiana Pacers",骑士,步行者,128,119,,
+2026-11-21,08:30:00,NBA,"Detroit Pistons","Toronto Raptors",活塞,猛龙,102,105,,
+2026-11-21,09:00:00,NBA,"Chicago Bulls","Washington Wizards",公牛,奇才,94,98,,
+2026-11-21,09:00:00,NBA,"Oklahoma City Thunder","New Orleans Pelicans",雷霆,鹈鹕,126,120,,
+2026-11-21,10:30:00,NBA,"Utah Jazz","Phoenix Suns",爵士,太阳,101,111,,
+2026-11-21,11:00:00,NBA,"Denver Nuggets","Houston Rockets",掘金,火箭,133,124,,
+2026-11-21,11:00:00,NBA,"Los Angeles Lakers","Sacramento Kings",湖人,国王,106,104,,
 2026-11-21,14:30:00,澳大利亚篮球联赛,塔斯马尼亚跳蚁,伊拉瓦拉老鹰,塔斯马尼亚跳蚁,伊拉瓦拉老鹰,95,82,43,36
 2026-11-21,16:30:00,澳大利亚篮球联赛,墨尔本联,新西兰破坏者,墨尔本联,新西兰破坏者,94,91,50,44
 2026-11-21,23:00:00,德国篮球联赛,耶拿,罗斯托克,耶拿,罗斯托克,67,86,33,39
 2026-11-22,01:30:00,德国篮球联赛,不伦瑞克,班贝格,不伦瑞克,班贝格,75,82,48,35
+2026-11-22,02:00:00,NBA,"Philadelphia 76ers","Milwaukee Bucks",76人,雄鹿,132,129,,
 2026-11-22,03:00:00,德国篮球联赛,奥尔登堡,法兰克福,奥尔登堡,法兰克福,74,86,42,40
 2026-11-22,03:00:00,德国篮球联赛,特里尔,开姆尼茨,特里尔,开姆尼茨,80,93,41,46
+2026-11-22,08:30:00,NBA,"New York Knicks","Portland Trail Blazers",尼克斯,开拓者,97,96,,
+2026-11-22,09:00:00,NBA,"Dallas Mavericks","LA Clippers",独行侠,快船,110,100,,
+2026-11-22,09:00:00,NBA,"Minnesota Timberwolves","Memphis Grizzlies",森林狼,灰熊,104,95,,
+2026-11-22,09:00:00,NBA,"San Antonio Spurs","New Orleans Pelicans",马刺,鹈鹕,114,91,,
+2026-11-22,11:00:00,NBA,"Sacramento Kings","Boston Celtics",国王,凯尔特人,97,96,,
 2026-11-22,12:00:00,澳大利亚篮球联赛,东南墨尔本凤凰,凯恩斯太攀蛇,东南墨尔本凤凰,凯恩斯太攀蛇,92,95,50,59
 2026-11-22,14:00:00,澳大利亚篮球联赛,布里斯班子弹,悉尼国王,布里斯班子弹,悉尼国王,115,104,54,52
 2026-11-22,23:30:00,德国篮球联赛,汉堡,哈根,汉堡,哈根,97,94,44,44
 2026-11-22,23:30:00,德国篮球联赛,路德维希堡,魏森费尔斯,路德维希堡,魏森费尔斯,96,87,41,39
 2026-11-23,01:00:00,德国篮球联赛,柏林阿尔巴,拜仁,柏林阿尔巴,拜仁,79,90,43,46
 2026-11-23,01:30:00,德国篮球联赛,波恩,乌尔姆,波恩,乌尔姆,89,72,55,35
+2026-11-23,04:30:00,NBA,"Atlanta Hawks","Detroit Pistons",老鹰,活塞,107,97,,
+2026-11-23,07:00:00,NBA,"Miami Heat","Oklahoma City Thunder",热火,雷霆,123,113,,
+2026-11-23,08:00:00,NBA,"Chicago Bulls","Denver Nuggets",公牛,掘金,145,151,,
+2026-11-23,08:00:00,NBA,"Utah Jazz","Dallas Mavericks",爵士,独行侠,114,116,,
+2026-11-23,08:00:00,NBA,"Washington Wizards","Orlando Magic",奇才,魔术,116,96,,
+2026-11-23,09:00:00,NBA,"New York Knicks","Indiana Pacers",尼克斯,步行者,113,106,,
+2026-11-23,09:30:00,NBA,"Golden State Warriors","Boston Celtics",勇士,凯尔特人,88,87,,
+2026-11-24,08:00:00,NBA,"Charlotte Hornets","Memphis Grizzlies",黄蜂,灰熊,111,117,,
+2026-11-24,08:00:00,NBA,"Philadelphia 76ers","Portland Trail Blazers",76人,开拓者,111,128,,
+2026-11-24,08:30:00,NBA,"Indiana Pacers","Oklahoma City Thunder",步行者,雷霆,125,120,,
+2026-11-24,08:30:00,NBA,"Minnesota Timberwolves","Brooklyn Nets",森林狼,篮网,142,116,,
+2026-11-24,08:30:00,NBA,"Toronto Raptors","Milwaukee Bucks",猛龙,雄鹿,111,116,,
+2026-11-24,09:00:00,NBA,"Chicago Bulls","Cleveland Cavaliers",公牛,骑士,122,108,,
+2026-11-24,09:00:00,NBA,"New Orleans Pelicans","Phoenix Suns",鹈鹕,太阳,119,123,,
+2026-11-24,09:30:00,NBA,"Houston Rockets","LA Clippers",火箭,快船,116,104,,
+2026-11-24,11:00:00,NBA,"Los Angeles Lakers","Utah Jazz",湖人,爵士,109,94,,
+2026-11-24,11:00:00,NBA,"Sacramento Kings","San Antonio Spurs",国王,马刺,107,123,,
 2026-11-25,01:00:00,Euroleague,贝西克塔斯,巴黎,贝西克塔斯,巴黎,76,88,33,45
 2026-11-25,02:00:00,Euroleague,贝红星,博洛尼亚,贝红星,博洛尼亚,84,108,41,50
 2026-11-25,03:00:00,Euroleague,拜仁,马卡比,拜仁,马卡比,79,87,43,50
 2026-11-25,03:30:00,Euroleague,巴伦西亚,帕纳辛纳科斯,巴伦西亚,帕纳辛纳科斯,83,86,34,39
 2026-11-25,03:45:00,Euroleague,里昂,米兰,里昂,米兰,91,95,43,58
 2026-11-25,04:00:00,Euroleague,巴萨,费内巴切,巴萨,费内巴切,77,83,45,39
+2026-11-25,08:00:00,NBA,"Orlando Magic","Detroit Pistons",魔术,活塞,86,104,,
+2026-11-25,09:00:00,NBA,"Washington Wizards","Boston Celtics",奇才,凯尔特人,116,131,,
+2026-11-25,11:00:00,NBA,"Denver Nuggets","Dallas Mavericks",掘金,独行侠,101,120,,
 2026-11-26,00:00:00,Euroleague,迪拜,贝游击,迪拜,贝游击,71,84,40,37
 2026-11-26,03:15:00,Euroleague,奥林匹亚科斯,特拉维夫工人,奥林匹亚科斯,特拉维夫工人,104,79,49,44
 2026-11-26,03:30:00,Euroleague,巴斯克尼亚,埃菲斯,巴斯克尼亚,埃菲斯,86,81,41,46
 2026-11-26,03:45:00,Euroleague,皇马,萨拉基利斯,皇马,萨拉基利斯,108,93,51,36
-2026-11-29,06:00:00,NBA,Washington Wizards,Orlando Magic,奇才,魔术,91,116,,
-2026-11-29,07:00:00,NBA,Charlotte Hornets,Brooklyn Nets,黄蜂,篮网,116,118,,
-2026-11-29,09:00:00,NBA,Chicago Bulls,Indiana Pacers,公牛,步行者,108,107,,
-2026-11-29,09:00:00,NBA,Milwaukee Bucks,Oklahoma City Thunder,雄鹿,雷霆,119,111,,
-2026-11-29,09:30:00,NBA,Houston Rockets,Philadelphia 76ers,火箭,76人,131,93,,
-2026-11-30,04:30:00,NBA,Cleveland Cavaliers,Miami Heat,骑士,热火,119,124,,
-2026-11-30,05:00:00,NBA,Memphis Grizzlies,Los Angeles Lakers,灰熊,湖人,95,103,,
-2026-11-30,05:00:00,NBA,San Antonio Spurs,Boston Celtics,马刺,凯尔特人,126,105,,
-2026-11-30,06:00:00,NBA,Utah Jazz,Phoenix Suns,爵士,太阳,112,105,,
-2026-11-30,07:00:00,NBA,Detroit Pistons,Orlando Magic,活塞,魔术,101,108,,
-2026-11-30,07:00:00,NBA,New York Knicks,Atlanta Hawks,尼克斯,老鹰,108,132,,
-2026-11-30,07:00:00,NBA,Portland Trail Blazers,New Orleans Pelicans,开拓者,鹈鹕,112,109,,
-2026-11-30,07:00:00,NBA,Toronto Raptors,Denver Nuggets,猛龙,掘金,118,105,,
-2026-11-30,09:30:00,NBA,Golden State Warriors,LA Clippers,勇士,快船,105,103,,
-2026-11-30,10:00:00,NBA,Sacramento Kings,Minnesota Timberwolves,国王,森林狼,98,116,,
-2026-12-01,08:00:00,NBA,Charlotte Hornets,Washington Wizards,黄蜂,奇才,115,103,,
-2026-12-01,08:00:00,NBA,Detroit Pistons,Denver Nuggets,活塞,掘金,112,99,,
-2026-12-01,08:30:00,NBA,Brooklyn Nets,Oklahoma City Thunder,篮网,雷霆,101,109,,
-2026-12-01,08:30:00,NBA,Houston Rockets,Los Angeles Lakers,火箭,湖人,110,105,,
-2026-12-01,09:00:00,NBA,Dallas Mavericks,Boston Celtics,独行侠,凯尔特人,101,125,,
-2026-12-01,09:00:00,NBA,Milwaukee Bucks,San Antonio Spurs,雄鹿,马刺,132,125,,
-2026-12-01,11:00:00,NBA,Sacramento Kings,New Orleans Pelicans,国王,鹈鹕,105,113,,
-2026-12-02,08:00:00,NBA,Cleveland Cavaliers,Indiana Pacers,骑士,步行者,107,124,,
-2026-12-02,08:00:00,NBA,Philadelphia 76ers,Memphis Grizzlies,76人,灰熊,103,97,,
-2026-12-02,08:30:00,NBA,Miami Heat,Atlanta Hawks,热火,老鹰,105,100,,
-2026-12-02,09:00:00,NBA,Chicago Bulls,New York Knicks,公牛,尼克斯,123,117,,
-2026-12-02,09:30:00,NBA,Houston Rockets,Toronto Raptors,火箭,猛龙,119,114,,
-2026-12-02,10:00:00,NBA,Phoenix Suns,LA Clippers,太阳,快船,94,104,,
-2026-12-02,11:00:00,NBA,Golden State Warriors,Utah Jazz,勇士,爵士,110,114,,
-2026-12-02,12:00:00,NBA,Portland Trail Blazers,Minnesota Timberwolves,开拓者,森林狼,104,113,,
-2026-12-02,16:30:00,澳大利亚篮球联赛,阿德莱德36人,东南墨尔本凤凰,阿德莱德36人,东南墨尔本凤凰,86,75,,
-2026-12-03,08:00:00,NBA,Detroit Pistons,Memphis Grizzlies,活塞,灰熊,97,89,,
-2026-12-03,08:00:00,NBA,Philadelphia 76ers,Denver Nuggets,76人,掘金,119,103,,
-2026-12-03,08:30:00,NBA,Boston Celtics,Charlotte Hornets,凯尔特人,黄蜂,105,99,,
-2026-12-03,09:00:00,NBA,Atlanta Hawks,Indiana Pacers,老鹰,步行者,119,127,,
-2026-12-03,09:00:00,NBA,Dallas Mavericks,Orlando Magic,独行侠,魔术,96,104,,
-2026-12-03,09:00:00,NBA,Milwaukee Bucks,New York Knicks,雄鹿,尼克斯,114,103,,
-2026-12-03,09:00:00,NBA,New Orleans Pelicans,Los Angeles Lakers,鹈鹕,湖人,123,129,,
-2026-12-03,09:00:00,NBA,Oklahoma City Thunder,Brooklyn Nets,雷霆,篮网,111,119,,
-2026-12-03,09:00:00,NBA,San Antonio Spurs,Toronto Raptors,马刺,猛龙,120,109,,
-2026-12-03,10:00:00,NBA,Phoenix Suns,Sacramento Kings,太阳,国王,116,101,,
-2026-12-03,11:30:00,NBA,LA Clippers,Minnesota Timberwolves,快船,森林狼,122,124,,
-2026-12-03,17:00:00,澳大利亚篮球联赛,布里斯班子弹,珀斯野猫,布里斯班子弹,珀斯野猫,85,101,,
+2026-11-26,06:00:00,NBA,"Philadelphia 76ers","Miami Heat",76人,热火,111,104,,
+2026-11-26,08:00:00,NBA,"Charlotte Hornets","Chicago Bulls",黄蜂,公牛,105,107,,
+2026-11-26,08:30:00,NBA,"New York Knicks","Cleveland Cavaliers",尼克斯,骑士,121,102,,
+2026-11-26,08:30:00,NBA,"Oklahoma City Thunder","Minnesota Timberwolves",雷霆,森林狼,106,113,,
+2026-11-26,09:00:00,NBA,"Memphis Grizzlies","LA Clippers",灰熊,快船,115,97,,
+2026-11-26,09:00:00,NBA,"Milwaukee Bucks","Brooklyn Nets",雄鹿,篮网,97,104,,
+2026-11-26,09:30:00,NBA,"Houston Rockets","Phoenix Suns",火箭,太阳,116,104,,
+2026-11-26,11:00:00,NBA,"Golden State Warriors","Sacramento Kings",勇士,国王,129,110,,
+2026-11-26,11:00:00,NBA,"Portland Trail Blazers","San Antonio Spurs",开拓者,马刺,116,111,,
+2026-11-28,08:00:00,NBA,"New York Knicks","Miami Heat",尼克斯,热火,105,108,,
+2026-11-28,08:30:00,NBA,"Detroit Pistons","Milwaukee Bucks",活塞,雄鹿,113,98,,
+2026-11-28,08:30:00,NBA,"Indiana Pacers","Philadelphia 76ers",步行者,76人,87,111,,
+2026-11-28,08:30:00,NBA,"Toronto Raptors","Brooklyn Nets",猛龙,篮网,124,100,,
+2026-11-28,09:00:00,NBA,"Boston Celtics","Atlanta Hawks",凯尔特人,老鹰,86,87,,
+2026-11-28,09:30:00,NBA,"Minnesota Timberwolves","Memphis Grizzlies",森林狼,灰熊,109,114,,
+2026-11-28,10:00:00,NBA,"Phoenix Suns","Dallas Mavericks",太阳,独行侠,109,113,,
+2026-11-28,10:30:00,NBA,"LA Clippers","New Orleans Pelicans",快船,鹈鹕,104,105,,
+2026-11-28,10:30:00,NBA,"Portland Trail Blazers","Golden State Warriors",开拓者,勇士,116,94,,
+2026-11-28,10:30:00,NBA,"San Antonio Spurs","Los Angeles Lakers",马刺,湖人,99,96,,
+2026-11-28,10:30:00,NBA,"Utah Jazz","Denver Nuggets",爵士,掘金,107,120,,
+2026-11-29,06:00:00,NBA,"Washington Wizards","Orlando Magic",奇才,魔术,91,116,,
+2026-11-29,07:00:00,NBA,"Charlotte Hornets","Brooklyn Nets",黄蜂,篮网,116,118,,
+2026-11-29,09:00:00,NBA,"Chicago Bulls","Indiana Pacers",公牛,步行者,108,107,,
+2026-11-29,09:00:00,NBA,"Milwaukee Bucks","Oklahoma City Thunder",雄鹿,雷霆,119,111,,
+2026-11-29,09:30:00,NBA,"Houston Rockets","Philadelphia 76ers",火箭,76人,131,93,,
+2026-11-30,04:30:00,NBA,"Cleveland Cavaliers","Miami Heat",骑士,热火,119,124,,
+2026-11-30,05:00:00,NBA,"Memphis Grizzlies","Los Angeles Lakers",灰熊,湖人,95,103,,
+2026-11-30,05:00:00,NBA,"San Antonio Spurs","Boston Celtics",马刺,凯尔特人,126,105,,
+2026-11-30,06:00:00,NBA,"Utah Jazz","Phoenix Suns",爵士,太阳,112,105,,
+2026-11-30,07:00:00,NBA,"Detroit Pistons","Orlando Magic",活塞,魔术,101,108,,
+2026-11-30,07:00:00,NBA,"New York Knicks","Atlanta Hawks",尼克斯,老鹰,108,132,,
+2026-11-30,07:00:00,NBA,"Portland Trail Blazers","New Orleans Pelicans",开拓者,鹈鹕,112,109,,
+2026-11-30,07:00:00,NBA,"Toronto Raptors","Denver Nuggets",猛龙,掘金,118,105,,
+2026-11-30,09:30:00,NBA,"Golden State Warriors","LA Clippers",勇士,快船,105,103,,
+2026-11-30,10:00:00,NBA,"Sacramento Kings","Minnesota Timberwolves",国王,森林狼,98,116,,
+2026-12-01,08:00:00,NBA,"Charlotte Hornets","Washington Wizards",黄蜂,奇才,115,103,,
+2026-12-01,08:00:00,NBA,"Detroit Pistons","Denver Nuggets",活塞,掘金,112,99,,
+2026-12-01,08:30:00,NBA,"Brooklyn Nets","Oklahoma City Thunder",篮网,雷霆,101,109,,
+2026-12-01,08:30:00,NBA,"Houston Rockets","Los Angeles Lakers",火箭,湖人,110,105,,
+2026-12-01,09:00:00,NBA,"Dallas Mavericks","Boston Celtics",独行侠,凯尔特人,101,125,,
+2026-12-01,09:00:00,NBA,"Milwaukee Bucks","San Antonio Spurs",雄鹿,马刺,132,125,,
+2026-12-01,11:00:00,NBA,"Sacramento Kings","New Orleans Pelicans",国王,鹈鹕,105,113,,
+2026-12-02,08:00:00,NBA,"Cleveland Cavaliers","Indiana Pacers",骑士,步行者,107,124,,
+2026-12-02,08:00:00,NBA,"Philadelphia 76ers","Memphis Grizzlies",76人,灰熊,103,97,,
+2026-12-02,08:30:00,NBA,"Miami Heat","Atlanta Hawks",热火,老鹰,105,100,,
+2026-12-02,09:00:00,NBA,"Chicago Bulls","New York Knicks",公牛,尼克斯,123,117,,
+2026-12-02,09:30:00,NBA,"Houston Rockets","Toronto Raptors",火箭,猛龙,119,114,,
+2026-12-02,10:00:00,NBA,"Phoenix Suns","LA Clippers",太阳,快船,94,104,,
+2026-12-02,11:00:00,NBA,"Golden State Warriors","Utah Jazz",勇士,爵士,110,114,,
+2026-12-02,12:00:00,NBA,"Portland Trail Blazers","Minnesota Timberwolves",开拓者,森林狼,104,113,,
+2026-12-03,08:00:00,NBA,"Detroit Pistons","Memphis Grizzlies",活塞,灰熊,97,89,,
+2026-12-03,08:00:00,NBA,"Philadelphia 76ers","Denver Nuggets",76人,掘金,119,103,,
+2026-12-03,08:30:00,NBA,"Boston Celtics","Charlotte Hornets",凯尔特人,黄蜂,105,99,,
+2026-12-03,09:00:00,NBA,"Atlanta Hawks","Indiana Pacers",老鹰,步行者,119,127,,
+2026-12-03,09:00:00,NBA,"Dallas Mavericks","Orlando Magic",独行侠,魔术,96,104,,
+2026-12-03,09:00:00,NBA,"Milwaukee Bucks","New York Knicks",雄鹿,尼克斯,114,103,,
+2026-12-03,09:00:00,NBA,"New Orleans Pelicans","Los Angeles Lakers",鹈鹕,湖人,123,129,,
+2026-12-03,09:00:00,NBA,"Oklahoma City Thunder","Brooklyn Nets",雷霆,篮网,111,119,,
+2026-12-03,09:00:00,NBA,"San Antonio Spurs","Toronto Raptors",马刺,猛龙,120,109,,
+2026-12-03,10:00:00,NBA,"Phoenix Suns","Sacramento Kings",太阳,国王,116,101,,
+2026-12-03,11:30:00,NBA,"LA Clippers","Minnesota Timberwolves",快船,森林狼,122,124,,
+2026-12-04,08:30:00,NBA,"Miami Heat","Washington Wizards",热火,奇才,125,121,,
+2026-12-04,09:00:00,NBA,"Chicago Bulls","Cleveland Cavaliers",公牛,骑士,104,116,,
+2026-12-04,11:00:00,NBA,"Portland Trail Blazers","Utah Jazz",开拓者,爵士,118,109,,
+2026-12-05,08:00:00,NBA,"Atlanta Hawks","Philadelphia 76ers",老鹰,76人,107,98,,
+2026-12-05,10:30:00,NBA,"Dallas Mavericks","San Antonio Spurs",独行侠,马刺,122,129,,
+2026-12-06,08:30:00,NBA,"Detroit Pistons","Boston Celtics",活塞,凯尔特人,103,117,,
+2026-12-06,11:00:00,NBA,"Portland Trail Blazers","Memphis Grizzlies",开拓者,灰熊,88,102,,
+2026-12-07,04:30:00,NBA,"Houston Rockets","Phoenix Suns",火箭,太阳,121,110,,
+2026-12-07,06:00:00,NBA,"Utah Jazz","Milwaukee Bucks",爵士,雄鹿,136,109,,
+2026-12-07,07:00:00,NBA,"Cleveland Cavaliers","Orlando Magic",骑士,魔术,105,118,,
+2026-12-07,07:00:00,NBA,"New York Knicks","Washington Wizards",尼克斯,奇才,112,115,,
+2026-12-07,08:00:00,NBA,"Minnesota Timberwolves","LA Clippers",森林狼,快船,105,104,,
+2026-12-07,08:00:00,NBA,"Oklahoma City Thunder","Los Angeles Lakers",雷霆,湖人,113,117,,
+2026-12-07,10:00:00,NBA,"Denver Nuggets","Sacramento Kings",掘金,国王,115,102,,
+2026-12-08,08:00:00,NBA,"Indiana Pacers","Miami Heat",步行者,热火,138,110,,
+2026-12-08,08:30:00,NBA,"Toronto Raptors","Charlotte Hornets",猛龙,黄蜂,117,111,,
+2026-12-08,09:00:00,NBA,"Chicago Bulls","Brooklyn Nets",公牛,篮网,91,118,,
+2026-12-08,09:00:00,NBA,"New Orleans Pelicans","Golden State Warriors",鹈鹕,勇士,119,120,,
+2026-12-09,08:00:00,NBA,"Atlanta Hawks","Boston Celtics",老鹰,凯尔特人,97,111,,
+2026-12-09,10:30:00,NBA,"Memphis Grizzlies","San Antonio Spurs",灰熊,马刺,91,109,,
+2026-12-11,08:00:00,NBA,"Charlotte Hornets","New York Knicks",黄蜂,尼克斯,103,114,,
+2026-12-11,08:00:00,NBA,"Orlando Magic","Chicago Bulls",魔术,公牛,101,106,,
+2026-12-11,08:00:00,NBA,"Philadelphia 76ers","Detroit Pistons",76人,活塞,93,110,,
+2026-12-11,08:00:00,NBA,"Washington Wizards","Indiana Pacers",奇才,步行者,106,105,,
+2026-12-11,08:30:00,NBA,"Brooklyn Nets","New Orleans Pelicans",篮网,鹈鹕,121,116,,
+2026-12-11,08:30:00,NBA,"Miami Heat","Cleveland Cavaliers",热火,骑士,139,89,,
+2026-12-11,09:00:00,NBA,"Dallas Mavericks","Portland Trail Blazers",独行侠,开拓者,129,95,,
+2026-12-11,09:00:00,NBA,"Milwaukee Bucks","Toronto Raptors",雄鹿,猛龙,119,130,,
+2026-12-11,10:00:00,NBA,"Phoenix Suns","Oklahoma City Thunder",太阳,雷霆,104,123,,
+2026-12-11,11:00:00,NBA,"Golden State Warriors","Denver Nuggets",勇士,掘金,142,117,,
+2026-12-11,11:00:00,NBA,"Los Angeles Lakers","Utah Jazz",湖人,爵士,119,120,,
+2026-12-11,11:00:00,NBA,"Sacramento Kings","Minnesota Timberwolves",国王,森林狼,109,106,,
+2026-12-11,11:30:00,NBA,"LA Clippers","Houston Rockets",快船,火箭,113,127,,
+2026-12-12,09:00:00,NBA,"Boston Celtics","San Antonio Spurs",凯尔特人,马刺,94,84,,
+2026-12-13,06:00:00,NBA,"Memphis Grizzlies","Milwaukee Bucks",灰熊,雄鹿,136,103,,
+2026-12-13,08:00:00,NBA,"Washington Wizards","Charlotte Hornets",奇才,黄蜂,90,96,,
+2026-12-13,08:30:00,NBA,"Philadelphia 76ers","Orlando Magic",76人,魔术,100,118,,
+2026-12-13,09:00:00,NBA,"Cleveland Cavaliers","Golden State Warriors",骑士,勇士,106,116,,
+2026-12-13,09:30:00,NBA,"Miami Heat","New York Knicks",热火,尼克斯,104,98,,
+2026-12-13,10:00:00,NBA,"Phoenix Suns","Minnesota Timberwolves",太阳,森林狼,119,131,,
+2026-12-13,10:30:00,NBA,"Utah Jazz","Denver Nuggets",爵士,掘金,123,137,,
+2026-12-13,11:00:00,NBA,"Portland Trail Blazers","Atlanta Hawks",开拓者,老鹰,114,121,,

@@ -1544,6 +1544,7 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-10-20,03:00:00,"English Premier League","Tottenham Hotspur","Coventry City",托特纳姆热刺,考文垂,3,1,1,0
 2026-10-20,03:00:00,"Spanish La Liga",Getafe,"Rayo Vallecano",赫塔菲,巴列卡诺,1,1,0,1
 2026-10-20,12:00:00,"Portuguese Primeira Liga",布拉加,吉尔维森特,布拉加,吉尔维森特,1,2,1,0
+2026-10-20,12:00:00,荷乙,阿贾克斯U21,格拉夫,阿贾克斯U21,格拉夫,2,1,1,1
 2026-10-21,00:45:00,"UEFA Champions League",Fenerbahce,"Slavia Prague",费内巴切,布拉格斯拉维亚,2,2,2,1
 2026-10-21,00:45:00,"UEFA Champions League","Sabah FK","Borussia Dortmund",萨巴赫,多特蒙德,1,2,1,1
 2026-10-21,03:00:00,"UEFA Champions League","AS Roma","Slovan Bratislava",罗马,布拉迪斯拉发,4,0,2,0
@@ -1607,6 +1608,8 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-10-24,03:00:00,"English Premier League","Ipswich Town","Nottingham Forest",伊普斯维奇,诺丁汉森林,1,1,1,1
 2026-10-24,03:00:00,"Spanish La Liga",Alavés,Málaga,阿拉维斯,马拉加,1,1,0,1
 2026-10-24,12:00:00,"Portuguese Primeira Liga",阿马多拉,卡萨比亚,阿马多拉,卡萨比亚,0,2,0,1
+2026-10-24,12:00:00,荷乙,布雷达,赫拉克勒,布雷达,赫拉克勒,1,1,1,1
+2026-10-24,12:00:00,荷乙,格拉夫,瓦尔韦克,格拉夫,瓦尔韦克,1,1,1,0
 2026-10-24,19:30:00,"English Premier League","Aston Villa","Manchester City",阿斯顿维拉,曼城,2,1,1,0
 2026-10-24,20:00:00,"Spanish La Liga","Rayo Vallecano",Elche,巴列卡诺,埃尔切,0,3,0,2
 2026-10-24,21:00:00,"Italian Serie A",Cagliari,Bologna,卡利亚里,博洛尼亚,0,2,0,0
@@ -1669,6 +1672,7 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-10-28,02:15:00,"AFC Champions League Two","Al-Shorta SC","Al-Hussein SC",警察队,侯赛因伊尔比德,1,1,0,1
 2026-10-28,03:45:00,"Italian Serie A","AS Roma",Cagliari,罗马,卡利亚里,4,2,2,1
 2026-10-28,03:45:00,"Italian Serie A",Torino,Como,都灵,科莫,1,3,1,0
+2026-10-28,12:00:00,荷乙,罗达JC,格拉夫,罗达JC,格拉夫,1,0,0,0
 2026-10-28,18:00:00,"AFC Champions League Elite","Gamba Osaka","Buriram United",大阪钢巴,武里南联,1,1,0,1
 2026-10-28,18:00:00,"AFC Champions League Elite","Kashima Antlers","Pohang Steelers",鹿岛鹿角,浦项制铁,3,0,0,0
 2026-10-28,20:15:00,"AFC Champions League Two","Persib Bandung","Melbourne Victory",佩西比万隆,墨尔本胜利,2,0,0,0
@@ -1693,6 +1697,7 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-10-30,01:30:00,"Italian Serie A",Frosinone,Lecce,弗罗西诺内,莱切,5,1,2,0
 2026-10-30,03:45:00,"Italian Serie A",Fiorentina,Atalanta,佛罗伦萨,亚特兰大,2,2,0,1
 2026-10-30,12:00:00,"Portuguese Primeira Liga",本菲卡,吉尔维森特,本菲卡,吉尔维森特,4,1,2,0
+2026-10-30,12:00:00,荷乙,特莱弗斯,赫拉克勒,特莱弗斯,赫拉克勒,1,0,0,0
 2026-10-31,02:00:00,"French Ligue 1","Le Havre AC","Paris Saint-Germain",勒阿弗尔,巴黎圣日耳曼,1,5,1,2
 2026-10-31,02:00:00,"French Ligue 1",Nice,"Stade Rennais",尼斯,雷恩,5,2,3,1
 2026-10-31,03:00:00,荷乙,"RKC Waalwijk","Almere City",RKC瓦尔韦克,阿梅尔城,1,2,0,1
@@ -1700,6 +1705,7 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-10-31,04:00:00,"Spanish La Liga",Villarreal,Espanyol,比利亚雷亚尔,西班牙人,0,1,0,0
 2026-10-31,04:05:00,"French Ligue 1",Lille,Lens,里尔,朗斯,1,0,0,0
 2026-10-31,12:00:00,"Portuguese Primeira Liga",莫雷拉人,阿马多拉,莫雷拉人,阿马多拉,2,1,0,0
+2026-10-31,12:00:00,荷乙,福伦丹,格拉夫,福伦丹,格拉夫,1,2,1,0
 2026-10-31,20:30:00,"English Premier League",Chelsea,"Manchester United",切尔西,曼联,2,0,0,0
 2026-10-31,21:00:00,"Spanish La Liga",Levante,"Atlético Madrid",莱万特,马德里竞技,0,2,0,1
 2026-10-31,22:00:00,"Italian Serie A",Bologna,Monza,博洛尼亚,蒙扎,2,1,1,1
@@ -1751,6 +1757,7 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-11-03,04:00:00,"English Premier League","Newcastle United",Everton,纽卡斯尔联,埃弗顿,0,1,0,0
 2026-11-03,04:00:00,"Spanish La Liga",Deportivo,Osasuna,拉科鲁尼亚,奥萨苏纳,2,1,0,1
 2026-11-03,12:00:00,"Portuguese Primeira Liga",吉尔维森特,吉马良斯,吉尔维森特,吉马良斯,0,0,0,0
+2026-11-03,12:00:00,荷乙,赫拉克勒,奥斯,赫拉克勒,奥斯,2,0,1,0
 2026-11-03,15:45:00,"AFC Champions League Elite","Newcastle Jets","Shanghai Port FC",纽卡斯尔喷气机,上海海港,2,4,0,2
 2026-11-03,18:00:00,"AFC Champions League Elite","Jeonbuk Hyundai Motors","Johor Darul Ta'zim",全北现代,柔佛,2,0,2,0
 2026-11-03,18:00:00,"AFC Champions League Elite","Kashiwa Reysol","Daejeon Hana Citizen FC",柏太阳神,大田市民,2,0,0,0
@@ -1838,6 +1845,7 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-11-07,03:45:00,"Italian Serie A",Venezia,Udinese,威尼斯,乌迪内斯,2,1,0,0
 2026-11-07,04:00:00,"English Premier League",Everton,"Coventry City",埃弗顿,考文垂,3,1,0,0
 2026-11-07,04:00:00,"Spanish La Liga",Sevilla,Alavés,塞维利亚,阿拉维斯,0,0,0,0
+2026-11-07,12:00:00,荷乙,赫拉克勒,罗达JC,赫拉克勒,罗达JC,5,1,3,1
 2026-11-07,20:30:00,"English Premier League","Leeds United","Tottenham Hotspur",利兹联,托特纳姆热刺,1,0,0,0
 2026-11-07,21:00:00,"Spanish La Liga",Málaga,"Racing Santander",马拉加,桑坦德竞技,1,2,1,0
 2026-11-07,22:00:00,"Italian Serie A",Cagliari,Frosinone,卡利亚里,弗罗西诺内,1,0,1,0
@@ -1885,11 +1893,15 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-11-09,12:00:00,"Portuguese Primeira Liga",阿马多拉,本菲卡,阿马多拉,本菲卡,2,3,0,1
 2026-11-15,03:00:00,荷乙,"Almere City","Helmond Sport",阿梅尔城,赫尔蒙德体育,6,1,3,0
 2026-11-15,03:00:00,荷乙,"De Graafschap","TOP Oss",格拉夫夏普,TOP奥斯,1,2,0,1
+2026-11-15,12:00:00,荷乙,多德勒支,赫拉克勒,多德勒支,赫拉克勒,1,2,0,1
+2026-11-15,12:00:00,荷乙,格拉夫,奥斯,格拉夫,奥斯,1,2,0,1
 2026-11-21,03:00:00,荷乙,"Almere City","NAC Breda",阿梅尔城,NAC布雷达,1,4,0,3
 2026-11-21,03:00:00,荷乙,"TOP Oss","Roda JC Kerkrade",TOP奥斯,罗达JC,1,0,1,0
 2026-11-21,03:30:00,"German Bundesliga","Bayern Munich","FC Cologne",拜仁慕尼黑,科隆,1,1,1,1
 2026-11-21,03:45:00,"French Ligue 1",Troyes,"Le Havre AC",特鲁瓦,勒阿弗尔,3,1,1,1
 2026-11-21,04:00:00,"Spanish La Liga","Athletic Club",Espanyol,毕尔巴鄂竞技,西班牙人,0,1,0,0
+2026-11-21,12:00:00,荷乙,格拉夫,马斯特里赫特,格拉夫,马斯特里赫特,3,0,0,0
+2026-11-21,12:00:00,荷乙,赫拉克勒,埃因霍温青年队,赫拉克勒,埃因霍温青年队,2,1,1,0
 2026-11-21,20:30:00,"English Premier League","Manchester City",Fulham,曼城,富勒姆,1,1,0,1
 2026-11-21,21:00:00,"Spanish La Liga",Alavés,Deportivo,阿拉维斯,拉科鲁尼亚,3,1,1,1
 2026-11-21,22:00:00,"Italian Serie A",Como,Cagliari,科莫,卡利亚里,2,0,1,0
@@ -1943,6 +1955,7 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-11-24,03:45:00,"Italian Serie A",Monza,Fiorentina,蒙扎,佛罗伦萨,3,0,1,0
 2026-11-24,04:00:00,"English Premier League",Brentford,Everton,布伦特福德,埃弗顿,4,0,2,0
 2026-11-24,04:00:00,"Spanish La Liga",Levante,Elche,莱万特,埃尔切,1,1,0,0
+2026-11-24,12:00:00,荷乙,维特斯,格拉夫,维特斯,格拉夫,0,1,0,0
 2026-11-24,15:45:00,"AFC Champions League Elite","Newcastle Jets","Kashiwa Reysol",纽卡斯尔喷气机,柏太阳神,1,2,1,1
 2026-11-24,18:00:00,"AFC Champions League Elite","Daejeon Hana Citizen FC","Beijing Guoan",大田市民,北京国安,3,2,3,1
 2026-11-24,18:00:00,"AFC Champions League Elite","Kyoto Sanga","Pohang Steelers",京都不死鸟,浦项制铁,1,0,0,0
@@ -2028,6 +2041,7 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-11-28,03:45:00,"Italian Serie A",Venezia,Bologna,威尼斯,博洛尼亚,0,0,0,0
 2026-11-28,04:00:00,"English Premier League","Nottingham Forest",Chelsea,诺丁汉森林,切尔西,3,2,1,0
 2026-11-28,04:00:00,"Spanish La Liga",Levante,"Racing Santander",莱万特,桑坦德竞技,1,3,1,0
+2026-11-28,12:00:00,荷乙,阿贾克斯U21,赫拉克勒,阿贾克斯U21,赫拉克勒,4,4,1,3
 2026-11-28,21:00:00,"CAF Champions League","Young Africans","MC Alger",年轻非洲人,MC阿尔及尔,0,1,0,0
 2026-11-28,21:00:00,"Spanish La Liga","Real Betis","Rayo Vallecano",皇家贝蒂斯,巴列卡诺,0,1,0,0
 2026-11-28,22:00:00,"Italian Serie A",Frosinone,Parma,弗罗西诺内,帕尔马,3,0,0,0
@@ -2054,6 +2068,7 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-11-29,03:45:00,"Italian Serie A",Internazionale,Genoa,国际米兰,热那亚,4,0,3,0
 2026-11-29,04:00:00,"Spanish La Liga","Real Madrid",Alavés,皇马,阿拉维斯,1,2,0,1
 2026-11-29,12:00:00,"Portuguese Primeira Liga",吉马良斯,阿马多拉,吉马良斯,阿马多拉,1,1,1,1
+2026-11-29,12:00:00,荷乙,罗达JC,格拉夫,罗达JC,格拉夫,1,2,0,1
 2026-11-29,13:00:00,"Japanese J.League","Mito Hollyhock","V-Varen Nagasaki",水户蜀葵,长崎成功丸,1,0,0,0
 2026-11-29,13:00:00,"Japanese J.League","Yokohama F. Marinos","FC Tokyo",横滨水手,东京,1,1,1,1
 2026-11-29,14:00:00,"Japanese J.League","Kawasaki Frontale","Gamba Osaka",川崎前锋,大阪钢巴,1,2,1,0
@@ -2437,6 +2452,7 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-12-06,08:30:00,MLS,"New England Revolution","Columbus Crew",新英格兰革命,哥伦布机员,2,1,1,1
 2026-12-06,09:00:00,"Honduran Liga Nacional","FC Motagua",UPNFM,莫塔瓜,莫拉桑大学,1,2,1,0
 2026-12-06,11:00:00,"Mexican Liga BBVA MX","Cruz Azul",Toluca,蓝十字,托卢卡,2,0,0,0
+2026-12-06,12:00:00,荷乙,赫拉克勒,埃门,赫拉克勒,埃门,7,0,4,0
 2026-12-06,13:00:00,"Japanese J.League","Sanfrecce Hiroshima","Vissel Kobe",广岛三箭,神户胜利船,0,1,0,0
 2026-12-06,14:00:00,"Japanese J.League","Gamba Osaka","Yokohama F. Marinos",大阪钢巴,横滨水手,0,0,0,0
 2026-12-06,15:00:00,"Japanese J.League","Kashiwa Reysol","Avispa Fukuoka",柏太阳神,福冈黄蜂,1,0,1,0
@@ -2547,6 +2563,7 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-12-08,07:00:00,"Bolivian Liga Profesional",Blooming,"Real Potosí",邦明,皇家波托西,0,2,0,0
 2026-12-08,07:00:00,"Bolivian Liga Profesional","Independiente Petrolero","The Strongest",石油独立,最强者,3,5,1,1
 2026-12-08,07:00:00,"Bolivian Liga Profesional","Nacional Potosí","San Antonio Bulo Bulo",波托西国民,圣安东尼奥,3,0,0,0
+2026-12-08,12:00:00,荷乙,埃因霍温青年队,格拉夫,埃因霍温青年队,格拉夫,3,1,1,0
 2026-12-08,19:30:00,"Italian Serie B",Benevento,Padova,贝内文托,帕多瓦,3,1,1,1
 2026-12-08,22:00:00,"Italian Serie B",Carrarese,Pisa,卡拉雷塞,比萨,2,0,0,0
 2026-12-08,22:00:00,"Italian Serie B",Vicenza,Mantova,维琴察,曼托华,1,4,0,4
@@ -2669,6 +2686,8 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-12-12,06:30:00,"Bolivian Liga Profesional",Aurora,Blooming,奥罗拉,邦明,2,1,2,0
 2026-12-12,06:30:00,"Bolivian Liga Profesional","The Strongest",Guabirá,最强者,瓜维拉,1,2,1,1
 2026-12-12,08:30:00,"Bolivian Liga Profesional","Oriente Petrolero","Real Oruro",东方石油,奥鲁罗,2,1,0,0
+2026-12-12,12:00:00,荷乙,格拉夫,多德勒支,格拉夫,多德勒支,2,0,1,0
+2026-12-12,12:00:00,荷乙,赫拉克勒,福伦丹,赫拉克勒,福伦丹,4,0,3,0
 2026-12-12,13:00:00,"Japanese J.League","Cerezo Osaka","Machida Zelvia",大阪樱花,町田泽维亚,1,2,1,0
 2026-12-12,13:00:00,"Japanese J.League","Shimizu S-Pulse","Vissel Kobe",清水心跳,神户胜利船,3,2,0,2
 2026-12-12,15:00:00,"Japanese J.League","Gamba Osaka","Tokyo Verdy 1969",大阪钢巴,东京绿茵,1,0,1,0
@@ -2871,3 +2890,30 @@ date,kickoff_time,league,home_team,away_team,home_team_cn,away_team_cn,home_scor
 2026-12-17,04:00:00,"Spanish Copa del Rey",Mirandés,Deportivo,米兰德斯,拉科鲁尼亚,1,2,0,0
 2026-12-17,04:00:00,"Spanish Copa del Rey","Rayo Majadahonda",Osasuna,马亚达洪达闪电,奥萨苏纳,2,1,0,0
 2026-12-17,04:00:00,"Spanish Copa del Rey","Sant Andreu",Valencia,圣安德烈,瓦伦西亚,1,2,1,0
+2026-12-17,08:30:00,"Colombian Primera A","Atlético Bucaramanga","Independiente Santa Fe",布卡拉曼加竞技,圣塔菲独立,1,3,1,0
+2026-12-17,10:00:00,"Honduran Liga Nacional","Club Deportivo Marathón","Club Deportivo Olimpia",马拉松,奥林匹亚,1,1,0,0
+2026-12-17,19:30:00,"Indian Super League","Mumbai City FC","Mohun Bagan Super Giant",孟买城,莫亨巴根超级巨人,2,2,2,1
+2026-12-17,22:00:00,"Indian Super League","Bengaluru FC","East Bengal FC",班加罗尔,东孟加拉,3,3,2,3
+2026-12-18,01:45:00,"Dutch KNVB Beker","Excelsior '31","NEC Nijmegen",埃克塞尔西奥31,NEC奈梅亨,3,4,2,1
+2026-12-18,02:00:00,"Spanish Copa del Rey",Cádiz,"Sporting Gijón",加的斯,希洪体育,2,4,1,0
+2026-12-18,02:00:00,"Spanish Copa del Rey","FC Andorra",Tenerife,安道尔,特内里费,1,1,1,0
+2026-12-18,04:00:00,"Spanish Copa del Rey",Granada,"Athletic Club",格拉纳达,毕尔巴鄂竞技,0,6,0,3
+2026-12-18,04:00:00,"Spanish Copa del Rey","Real Ávila","Real Madrid",皇家阿维拉,皇马,1,3,0,1
+2026-12-18,04:00:00,"UEFA Conference League","Ajax Amsterdam",Getafe,阿贾克斯,赫塔菲,1,2,1,0
+2026-12-18,04:00:00,"UEFA Conference League","AS Monaco","Lincoln Red Imps",摩纳哥,林肯红魔鬼,6,0,5,0
+2026-12-18,04:00:00,"UEFA Conference League",Atalanta,"Mjällby AIF",亚特兰大,米亚尔比,4,0,3,0
+2026-12-18,04:00:00,"UEFA Conference League","Borac Banja Luka","Riga FC",巴尼亚卢卡战士,里加,0,6,0,1
+2026-12-18,04:00:00,"UEFA Conference League",Braga,Egnatia,布拉加,伊格纳迪亚,4,2,2,2
+2026-12-18,04:00:00,"UEFA Conference League","CSKA Sofia","FC Thun",索菲亚中央陆军,图恩,4,1,1,0
+2026-12-18,04:00:00,"UEFA Conference League","FC Lugano",Sint-Truidense,卢加诺,皇家圣图尔登,2,0,2,0
+2026-12-18,04:00:00,"UEFA Conference League","FC Midtjylland","Hajduk Split",中日德兰,哈伊杜克,0,0,0,0
+2026-12-18,04:00:00,"UEFA Conference League","FC Nordsjælland","KuPS Kuopio",北西兰,库奥皮奥,5,1,2,0
+2026-12-18,04:00:00,"UEFA Conference League","FC Twente","Kairat Almaty",特文特,阿拉木图中央体育场,1,0,1,0
+2026-12-18,04:00:00,"UEFA Conference League","Inter D'Escaldes",AGF,国际艾斯卡迪斯,奥胡斯,0,0,0,0
+2026-12-18,04:00:00,"UEFA Conference League",Jablonec,"Iberia 1999",亚布洛内茨,伊比利亚,1,0,0,0
+2026-12-18,04:00:00,"UEFA Conference League","KAA Gent","SK Brann",皇家根特,布兰,2,0,1,0
+2026-12-18,04:00:00,"UEFA Conference League","Kauno Zalgiris","SC Freiburg",考诺萨基列斯,弗赖堡,0,3,0,2
+2026-12-18,04:00:00,"UEFA Conference League",Pafos,"Heart of Midlothian",帕福斯,哈茨,0,2,0,1
+2026-12-18,04:00:00,"UEFA Conference League",Panathinaikos,"Brighton & Hove Albion",帕纳辛奈科斯,布莱顿,1,1,0,1
+2026-12-18,04:00:00,"UEFA Conference League","Red Star Belgrade",Trabzonspor,贝尔格莱德红星,特拉布宗体育,2,1,0,1
+2026-12-18,04:00:00,"UEFA Conference League","Universitatea Craiova","F.C. København",卡拉奥华大学,哥本哈根,0,3,0,1

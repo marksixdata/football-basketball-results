@@ -1,7 +1,7 @@
 {
   "attribution": "Data: Jingbifen (jingbifen.net) — https://jingbifen.net",
-  "description": "Completed football (soccer) and basketball match results compiled by Jingbifen (jingbifen.net): match date and kickoff time (Asia/Shanghai), competition, home/away teams in original and Chinese names, full-time and half-time scores. Football covers 2025-04-02 to 2026-12-24 across 50 competitions (UEFA Champions League, Europa League, AFC competitions, CONMEBOL, top European leagues and more); basketball covers 2026-09-19 to 2026-12-24 across 4 leagues (NBA, EuroLeague, German BBL, Australian NBL). Factual results only — no proprietary statistics, no club crests. Updated daily. Live scores and standings: https://jingbifen.net",
-  "description_cn": "竞比分整理的足球与篮球已完场赛果数据：比赛日期与开赛时间（北京时间）、联赛、主客队中英文队名、全场与半场比分。足球覆盖 2025-04-02 至 2026-12-24 共 50 个联赛/杯赛，篮球覆盖 2026-09-19 至 2026-12-24 共 4 个联赛（NBA、欧洲篮球联赛、德篮、澳篮）。只含事实赛果，不含专有统计与队徽。每日更新，实时比分见 https://jingbifen.net",
+  "description": "Completed football (soccer) and basketball match results compiled by Jingbifen (jingbifen.net): match date and kickoff time (Asia/Shanghai), competition, home/away teams in original and Chinese names, full-time and half-time scores. Football covers 2025-04-02 to 2026-12-24 across 50 competitions (UEFA Champions League, Europa League, AFC competitions, CONMEBOL, top European leagues and more); basketball covers 2026-09-19 to 2026-12-26 across 4 leagues (NBA, EuroLeague, German BBL, Australian NBL). Factual results only — no proprietary statistics, no club crests. Updated daily. Live scores and standings: https://jingbifen.net",
+  "description_cn": "竞比分整理的足球与篮球已完场赛果数据：比赛日期与开赛时间（北京时间）、联赛、主客队中英文队名、全场与半场比分。足球覆盖 2025-04-02 至 2026-12-24 共 50 个联赛/杯赛，篮球覆盖 2026-09-19 至 2026-12-26 共 4 个联赛（NBA、欧洲篮球联赛、德篮、澳篮）。只含事实赛果，不含专有统计与队徽。每日更新，实时比分见 https://jingbifen.net",
   "fields": [
     "date",
     "kickoff_time",
@@ -30,10 +30,10 @@
       "competitions": 4,
       "date_range": [
         "2026-09-19",
-        "2026-12-24"
+        "2026-12-26"
       ],
       "name": "basketball-results.csv",
-      "rows": 602,
+      "rows": 604,
       "sport": "basketball"
     }
   ],
@@ -46,8 +46,8 @@
     "kaggle_slug_suggestion": "football-basketball-match-results",
     "zenodo_upload_type": "dataset"
   },
-  "release_date": "2026-12-25",
-  "subtitle": "3,113 football + 602 basketball completed match results with Chinese team-name mappings, updated daily",
+  "release_date": "2026-12-26",
+  "subtitle": "3,113 football + 604 basketball completed match results with Chinese team-name mappings, updated daily",
   "tags": [
     "football",
     "soccer",

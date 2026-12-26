@@ -9,12 +9,12 @@ A dataset of completed football (soccer) and basketball match results, compiled 
 | 文件 File | 内容 Content | 行数 Rows |
 |---|---|---|
 | `football-results.csv` | 足球赛果 Football results | 3,113 |
-| `basketball-results.csv` | 篮球赛果 Basketball results | 602 |
+| `basketball-results.csv` | 篮球赛果 Basketball results | 604 |
 
 ## 覆盖范围 / Coverage
 
 - 足球 Football：2025-04-02 至 2026-12-24，50 个联赛/杯赛（欧冠、欧联、亚冠二级联赛、南美解放者杯、五大联赛等）。
-- 篮球 Basketball：2026-09-19 至 2026-12-24，4 个联赛（NBA、欧洲篮球联赛、德国篮球联赛、澳大利亚篮球联赛）。
+- 篮球 Basketball：2026-09-19 至 2026-12-26，4 个联赛（NBA、欧洲篮球联赛、德国篮球联赛、澳大利亚篮球联赛）。
 - 仅收录已完场比赛；比分字段完整无缺失，半场比分个别场次缺失时留空。
 
 ## 字段说明 / Fields
@@ -57,4 +57,4 @@ Released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please
 
 ## 版本 / Version
 
-v1，2026-12-03 首发；2026-12-25 更新至 3,113 场足球 + 602 场篮球，每日自动更新。
+v1，2026-12-03 首发；2026-12-26 更新至 3,113 场足球 + 604 场篮球，每日自动更新。

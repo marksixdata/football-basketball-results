@@ -8,14 +8,14 @@ A dataset of completed football (soccer) and basketball match results, compiled 
 
 | 文件 File | 内容 Content | 行数 Rows |
 |---|---|---|
-| `football-results.csv` | 足球赛果 Football results | 3,196 |
-| `basketball-results.csv` | 篮球赛果 Basketball results | 640 |
+| `football-results.csv` | 足球赛果 Football results | 3,209 |
+| `basketball-results.csv` | 篮球赛果 Basketball results | 655 |
 | `lottery-draw-results.csv` | 16彩种开奖结果 Lottery draw results (16 lotteries) | 1,587 |
 
 ## 覆盖范围 / Coverage
 
-- 足球 Football：2025-04-02 至 2026-12-31，50 个联赛/杯赛（欧冠、欧联、亚冠二级联赛、南美解放者杯、五大联赛等）。
-- 篮球 Basketball：2026-09-19 至 2026-12-30，4 个联赛（NBA、欧洲篮球联赛、德国篮球联赛、澳大利亚篮球联赛）。
+- 足球 Football：2025-04-02 至 2027-01-02，50 个联赛/杯赛（欧冠、欧联、亚冠二级联赛、南美解放者杯、五大联赛等）。
+- 篮球 Basketball：2026-09-19 至 2027-01-01，4 个联赛（NBA、欧洲篮球联赛、德国篮球联赛、澳大利亚篮球联赛）。
 - 仅收录已完场比赛；比分字段完整无缺失，半场比分个别场次缺失时留空。
 - 开奖 Lottery draws：16 个彩种（双色球、大乐透、福彩3D、排列3、排列5、7星彩、七乐彩、快乐8、浙江20选5、浙江6+1、黑龙江6+1、江苏7位数、福建36选7、福建22选5、福建31选7、河南4+1），共 1,587 期；全国彩种近 100–249 期，地方彩种按源头可查期数（10–100 期），最新一期至 2026-12-30。
 
@@ -61,6 +61,6 @@ Released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please
 
 ## 版本 / Version
 
-v1，2026-12-03 首发；2026-12-31 更新至 3,196 场足球 + 640 场篮球，新增 16 彩种开奖 1,587 期，每日自动更新。
+v1，2026-12-03 首发；2027-01-02 更新至 3,209 场足球 + 655 场篮球，含 16 彩种开奖 1,587 期，每日自动更新。
 
 Source: https://jingbifen.net
